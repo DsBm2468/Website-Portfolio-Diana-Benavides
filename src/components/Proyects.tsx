@@ -134,6 +134,11 @@ const ProyectsList: Proyect[] = [
     principal: { tipo: "imagen", src: img1CampamentoDesastre },
     galeria: [
       // { tipo: "video", src: cortoCampamentoDesastre },
+      { 
+        tipo: "video", 
+        src: "https://github.com/DsBm2468/Website-Portfolio-Diana-Benavides/releases/download/Videos-Proyectos.V1/CAMPAMENTO.DESASTRE.mp4",
+        ancha: true // Opcional: ponlo en true si quieres que ocupe todo el ancho de la fila
+      },
       { tipo: "imagen", src: img2CampamentoDesastre },
       { tipo: "video", src: video1CampamentoDesastre, loop: true },
       { tipo: "imagen", src: img3CampamentoDesastre },
@@ -160,6 +165,11 @@ const ProyectsList: Proyect[] = [
     principal: { tipo: "imagen", src: img1ElementCrasher },
     galeria: [
       // { tipo: "video", src: pilotoElementCrasher },
+        { 
+        tipo: "video", 
+        src: "https://github.com/DsBm2468/Website-Portfolio-Diana-Benavides/releases/download/Videos-Proyectos.V1/PILOTO.ANIMADO.-.ELEMENT.CRASHER.mp4",
+        ancha: true // Opcional: ponlo en true si quieres que ocupe todo el ancho de la fila
+      },
       { tipo: "imagen", src: img2ElementCrasher },
       { tipo: "imagen", src: img3ElementCrasher},
       { tipo: "imagen", src: img4ElementCrasher },
@@ -255,7 +265,21 @@ function RenderMedia({ item, alt }: { item: MediaItem; alt: string }) {
         muted={item.loop}
         controls={!item.loop}
         playsInline
-        preload="metadata"/>;
+        preload="metadata"
+        
+        style={
+           item.src.includes("releases/download")
+           ? {
+              height: "auto",
+              width: "100%",
+              maxWidth: "700px",
+              objectFit: "contain",
+              alignItems: "center",
+              margin: "0 auto"
+             } 
+            : undefined
+          }
+        />;
   }
 
   return <img src={item.src} alt={alt} loading="lazy" />;
