@@ -17,6 +17,7 @@ import img2CampamentoDesastre from "../assets/Elements-Of-Proyects/CAMPAMENTO DE
 import img3CampamentoDesastre from "../assets/Elements-Of-Proyects/CAMPAMENTO DESASTRE/BLENDER MODEL PERRO.png";
 import img4CampamentoDesastre from "../assets/Elements-Of-Proyects/CAMPAMENTO DESASTRE/BLENDER CLARA DEL BOSQUE DE DIA.png";
 import img5CampamentoDesastre from "../assets/Elements-Of-Proyects/CAMPAMENTO DESASTRE/BLENDER CLARA DEL BOSQUE DE NOCHE.png";
+// import cortoCampamentoDesastre from "../assets/Elements-Of-Proyects/CAMPAMENTO DESASTRE/CAMPAMENTO DESASTRE.mp4";
 import video1CampamentoDesastre from "../assets/Elements-Of-Proyects/CAMPAMENTO DESASTRE/ESCENA-PERRO-PERSIGUE-MARIPOSA.mp4";
 import video2CampamentoDesastre from "../assets/Elements-Of-Proyects/CAMPAMENTO DESASTRE/ESCENA-PERRO-ARMA-LA-TIENDA.mp4";
 import video3CampamentoDesastre from "../assets/Elements-Of-Proyects/CAMPAMENTO DESASTRE/GATO-DESEPCIONADO-TIRA-SU-LIBRETA.mp4";
@@ -33,6 +34,7 @@ import img4ElementCrasher from "../assets/Elements-Of-Proyects/ELEMENT CRASHER/T
 import img5ElementCrasher from "../assets/Elements-Of-Proyects/ELEMENT CRASHER/Lugar luego de caer el meteorito.png";
 import img6ElementCrasher from "../assets/Elements-Of-Proyects/ELEMENT CRASHER/ciudad por dentro.png";
 import img7ElementCrasher from "../assets/Elements-Of-Proyects/ELEMENT CRASHER/AFUERAS DEL PUEBLO NATAL DE BLAZE EN LLAMAS.png";
+// import pilotoElementCrasher from "../assets/Elements-Of-Proyects/ELEMENT CRASHER/PILOTO ANIMADO - ELEMENT CRASHER.mp4";
 import video1ElementCrasher from "../assets/Elements-Of-Proyects/ELEMENT CRASHER/FLASHBACK CAOS EN EL PUEBLO - animatic.mp4";
 import video2ElementCrasher from "../assets/Elements-Of-Proyects/ELEMENT CRASHER/FLASHBACK CAOS EN EL PUEBLO.mp4";
 import video3ElementCrasher from "../assets/Elements-Of-Proyects/ELEMENT CRASHER/CAIDA DE METEORITO - animatic.mp4";
@@ -83,6 +85,7 @@ type MediaItem ={
   tipo: "imagen" | "video"; // Solo acepta una de estas dos palabras
   src: string; // Nombre de la variable
   ancha?: boolean; // Permite estirar una foto/video de lado a lado abajo
+  loop?: boolean; // Permite activar la repetición automática solo en los videos que quieras
 }
 
 type Proyect = {
@@ -109,11 +112,11 @@ const ProyectsList: Proyect[] = [
     ],
     principal: { tipo: "imagen", src: img1LegacyElements },
     galeria: [
-      { tipo: "video", src: video1LegacyElements },
-      { tipo: "video", src: video2LegacyElements },
+      { tipo: "video", src: video1LegacyElements, loop: true },
+      { tipo: "video", src: video2LegacyElements, loop: true },
+      { tipo: "video", src: video3LegacyElements, loop: true },
       { tipo: "imagen", src: img2LegacyElements },
       { tipo: "imagen", src: img3LegacyElements },
-      { tipo: "video", src: video3LegacyElements },
       { tipo: "imagen", src: img4LegacyElements },
       { tipo: "imagen", src: img5LegacyElements },
     ]
@@ -130,17 +133,18 @@ const ProyectsList: Proyect[] = [
     ],
     principal: { tipo: "imagen", src: img1CampamentoDesastre },
     galeria: [
+      // { tipo: "video", src: cortoCampamentoDesastre },
       { tipo: "imagen", src: img2CampamentoDesastre },
-      { tipo: "video", src: video1CampamentoDesastre },
+      { tipo: "video", src: video1CampamentoDesastre, loop: true },
       { tipo: "imagen", src: img3CampamentoDesastre },
-      { tipo: "video", src: video2CampamentoDesastre },
+      { tipo: "video", src: video2CampamentoDesastre, loop: true },
       { tipo: "imagen", src: img4CampamentoDesastre },
       { tipo: "imagen", src: img5CampamentoDesastre },
-      { tipo: "video", src: video3CampamentoDesastre },
-      { tipo: "video", src: video4CampamentoDesastre },
-      { tipo: "video", src: video5CampamentoDesastre },
-      { tipo: "video", src: video6CampamentoDesastre },
-      { tipo: "video", src: video7CampamentoDesastre },
+      { tipo: "video", src: video3CampamentoDesastre, loop: true },
+      { tipo: "video", src: video4CampamentoDesastre, loop: true },
+      { tipo: "video", src: video5CampamentoDesastre, loop: true },
+      { tipo: "video", src: video6CampamentoDesastre, loop: true },
+      { tipo: "video", src: video7CampamentoDesastre, loop: true },
     ]
   },
 
@@ -155,20 +159,20 @@ const ProyectsList: Proyect[] = [
     ],
     principal: { tipo: "imagen", src: img1ElementCrasher },
     galeria: [
+      // { tipo: "video", src: pilotoElementCrasher },
       { tipo: "imagen", src: img2ElementCrasher },
-      { tipo: "imagen", src: img3ElementCrasher },
+      { tipo: "imagen", src: img3ElementCrasher},
       { tipo: "imagen", src: img4ElementCrasher },
-      { tipo: "video", src: video3ElementCrasher },
-      { tipo: "video", src: video4ElementCrasher },
-      { tipo: "video", src: video4ElementCrasher },
+      { tipo: "video", src: video3ElementCrasher, loop: true },
+      { tipo: "video", src: video4ElementCrasher, loop: true },
       { tipo: "imagen", src: img5ElementCrasher },
       { tipo: "imagen", src: img6ElementCrasher },
       { tipo: "imagen", src: img7ElementCrasher },
-      { tipo: "video", src: video1ElementCrasher },
-      { tipo: "video", src: video2ElementCrasher },
-      { tipo: "video", src: video5ElementCrasher },
-      { tipo: "video", src: video6ElementCrasher },
-      { tipo: "video", src: video7ElementCrasher },
+      { tipo: "video", src: video1ElementCrasher, loop: true },
+      { tipo: "video", src: video2ElementCrasher, loop: true },
+      { tipo: "video", src: video5ElementCrasher, loop: true },
+      { tipo: "video", src: video6ElementCrasher, loop: true },
+      { tipo: "video", src: video7ElementCrasher, loop: true },
     ]
   },
 
@@ -202,13 +206,13 @@ const ProyectsList: Proyect[] = [
     ],
     principal: { tipo: "imagen", src: img1Zoodrink },
     galeria: [
-      { tipo: "video", src: video1Zoodrink },
+      { tipo: "video", src: video1Zoodrink, loop: true },
       { tipo: "imagen", src: img2Zoodrink },
-      { tipo: "video", src: video2Zoodrink },
+      { tipo: "video", src: video2Zoodrink, loop: true },
       { tipo: "imagen", src: img3Zoodrink },
-      { tipo: "video", src: video3Zoodrink },
+      { tipo: "video", src: video3Zoodrink, loop: true },
       { tipo: "imagen", src: img4Zoodrink },
-      { tipo: "video", src: video4Zoodrink },
+      { tipo: "video", src: video4Zoodrink, loop: true },
     ]
   },
 
@@ -245,7 +249,13 @@ function RenderMedia({ item, alt }: { item: MediaItem; alt: string }) {
   if (!item.src) return null; // Si aún no has puesto archivo, no dibuja nada
 
   if (item.tipo === "video") {
-    return <video src={item.src} controls playsInline preload="metadata" />;
+    return <video src={item.src} 
+        loop={item.loop}
+        autoPlay={item.loop}
+        muted={item.loop}
+        controls={!item.loop}
+        playsInline
+        preload="metadata"/>;
   }
 
   return <img src={item.src} alt={alt} loading="lazy" />;

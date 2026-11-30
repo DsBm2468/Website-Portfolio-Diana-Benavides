@@ -32,6 +32,13 @@
   border-bottom: none;
 }
 
+.proyects-page .Titles-of-sections {
+  padding: 0.5rem 0;   /* Reemplaza con el padding que probaste en Inspeccionar */
+  margin-bottom: -2.5rem;    /* Ajusta si también quieres acercarlo al primer proyecto */
+  margin-top: 1.5rem;    /* Ajusta si también quieres acercarlo al primer proyecto */
+  /* font-size: 2.5rem; */ /* Descomenta y cambia esto solo si también ajustaste el tamaño de letra */
+}
+
 /* FILA SUPERIOR: Texto a la izquierda e imagen/video a la derecha */
 .project-top {
   width: 100%;
