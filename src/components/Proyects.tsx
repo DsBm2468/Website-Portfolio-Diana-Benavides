@@ -265,7 +265,7 @@ function RenderMedia({ item, alt }: { item: MediaItem; alt: string }) {
         muted={item.loop}
         controls={!item.loop}
         playsInline
-        preload="metadata"
+        preload={item.loop ? "auto" : "metadata"}//"metadata"
         
         style={
            item.src.includes("releases/download")
