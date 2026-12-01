@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 import logoDB from "../assets/PersonalIdentity/Logotipo principal.png";
 import pdfATS from "../assets/PDFs/Hoja_de_Vida_ATS_Diana_Sofia_Benavides.pdf";
-import pdfCV from "../assets/PDFs/Diagramacion del examen parcial hoja de vida - Diana Sofia Benavides M.pdf";
+import pdfCV from "../assets/PDFs/Diagramacion hoja de vida(CV VISUAL) - Diana Sofia Benavides M.pdf";
 import demoReel from "../assets/Elements-Header-AND-Footer/Demoreel nov 2026 (AUDIOVISUAL AND DESIGN) - Diana Benavides.mp4";
 
 function Hero() { // Hero es el término técnico en diseño web para la portada principal de la página

@@ -86,9 +86,9 @@ function AboutMe() {
                     <h2>FORMACIÓN COMPLEMENTARIA</h2>
 
                     <div className="education-card">
-                        <h4 style={{ color: "#2D3748" }}>Certificación "This is Animation"</h4>
-                        <h4 style={{ color: "#2D3748" }}>Julio 2025</h4>
-                        <p style={{ color: "#2D3748" }}>Yellowbrick (en alianza con Sony Pictures Animation y Sony Pictures Imageworks)</p>
+                        <h4 style={{ color: "#2D3748" }}>Certificación de Asistencia al curso de Iniciación al Marketing Digital con Inteligencia Artificial</h4>
+                        <h4 style={{ color: "#2D3748" }}>Octubre 2026</h4>
+                        <p style={{ color: "#2D3748" }}>BigSchool & mouredev</p>
                     </div>
 
                     <div className="education-card">
@@ -98,9 +98,9 @@ function AboutMe() {
                     </div>
 
                     <div className="education-card">
-                        <h4 style={{ color: "#2D3748" }}>Certificación de Asistencia al curso de Iniciación al Marketing Digital con Inteligencia Artificial</h4>
-                        <h4 style={{ color: "#2D3748" }}>Octubre 2026</h4>
-                        <p style={{ color: "#2D3748" }}>BigSchool & mouredev</p>
+                        <h4 style={{ color: "#2D3748" }}>Certificación "This is Animation"</h4>
+                        <h4 style={{ color: "#2D3748" }}>Julio 2025</h4>
+                        <p style={{ color: "#2D3748" }}>Yellowbrick (en alianza con Sony Pictures Animation y Sony Pictures Imageworks)</p>
                     </div>
                 </div>
             </div>
